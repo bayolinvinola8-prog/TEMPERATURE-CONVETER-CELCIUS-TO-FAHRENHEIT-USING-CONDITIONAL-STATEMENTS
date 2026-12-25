@@ -1,0 +1,28 @@
+SAMPLE RUN 1
+====================================
+       TEMPERATURE CONVERTER
+====================================
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Enter your choice (1 or 2): 1
+Enter temperature in Celsius: 32
+32.00 Celsius = 89.60 Fahrenheit
+
+SAMPLE RUN 2
+====================================
+       TEMPERATURE CONVERTER
+====================================
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Enter your choice (1 or 2): 2
+Enter temperature in Fahrenheit: 98.6
+98.60 Fahrenheit = 37.00 Celsius
+
+SAMPLE RUN 3
+====================================
+       TEMPERATURE CONVERTER
+====================================
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+Enter your choice (1 or 2): 5
+Invalid choice. Please select 1 or 2.

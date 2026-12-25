@@ -1,0 +1,5 @@
+====================================\n       TEMPERATURE CONVERTER\n====================================\n1. Celsius to Fahrenheit\n2. Fahrenheit to Celsius\nEnter your choice (1 or 2): Enter temperature in Celsius: 32.00 Celsius = 89.60 Fahrenheit\n
+---
+====================================\n       TEMPERATURE CONVERTER\n====================================\n1. Celsius to Fahrenheit\n2. Fahrenheit to Celsius\nEnter your choice (1 or 2): Enter temperature in Fahrenheit: 98.60 Fahrenheit = 37.00 Celsius\n
+---
+====================================\n       TEMPERATURE CONVERTER\n====================================\n1. Celsius to Fahrenheit\n2. Fahrenheit to Celsius\nEnter your choice (1 or 2): Invalid choice. Please select 1 or 2.\n
